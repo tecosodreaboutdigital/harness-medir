@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-10-05T23:43Z",
+ "checked_at": "2026-12-02T10:45Z",
  "method": "GitHub API through gh, read live on checked_at",
  "repos": {
   "superpowers": {
@@ -10,10 +10,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "MIT License - see LICENSE file for details",
-   "head_sha": "8ca22dba9a94f28898bbce59f2537ff4d87c747d",
-   "head_date": "2026-09-25T18:06:27Z",
-   "pushed_at": "2026-09-27T02:37:47Z",
-   "stars": 295648,
+   "head_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+   "head_date": "2026-11-03T22:17:07Z",
+   "pushed_at": "2026-11-28T05:13:56Z",
+   "stars": 330962,
    "html_url": "https://github.com/obra/superpowers"
   },
   "mattpocock-skills": {
@@ -24,10 +24,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "4588b32ecab9ecc9fc8cc6b6c5e7d675b6004b0d",
-   "head_date": "2026-10-05T11:17:18Z",
-   "pushed_at": "2026-10-05T12:04:32Z",
-   "stars": 277078,
+   "head_sha": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+   "head_date": "2026-11-30T22:42:01Z",
+   "pushed_at": "2026-11-30T22:42:24Z",
+   "stars": 337499,
    "html_url": "https://github.com/mattpocock/skills"
   },
   "c4-skills": {
@@ -55,7 +55,7 @@
    "head_sha": "2c606141936f1eeef17fa3043a72095b4765b9c2",
    "head_date": "2026-04-20T10:05:04Z",
    "pushed_at": "2026-04-20T10:05:04Z",
-   "stars": 217060,
+   "stars": 237938,
    "html_url": "https://github.com/multica-ai/andrej-karpathy-skills"
   },
   "ai-slop-cleaner": {
@@ -66,10 +66,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "MIT",
-   "head_sha": "13543f9d6fc1a13a15b68fe5c97baeb3268569e2",
-   "head_date": "2026-10-03T06:21:40Z",
-   "pushed_at": "2026-10-05T20:28:13Z",
-   "stars": 39602,
+   "head_sha": "a1ae209c28689111e35f71886a04f4ebf61d3188",
+   "head_date": "2026-12-01T15:18:15Z",
+   "pushed_at": "2026-12-02T10:10:22Z",
+   "stars": 41160,
    "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode"
   },
   "humanizer": {
@@ -80,10 +80,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "MIT",
-   "head_sha": "225a6f39ac85f76ee48dbad772ea4abe4ed6c9d8",
-   "head_date": "2026-09-28T05:54:38Z",
-   "pushed_at": "2026-09-28T05:55:12Z",
-   "stars": 54189,
+   "head_sha": "a32f24407364c74c812b43c15926d638bee1e072",
+   "head_date": "2026-11-19T18:53:14Z",
+   "pushed_at": "2026-11-19T18:53:14Z",
+   "stars": 76082,
    "html_url": "https://github.com/blader/humanizer"
   },
   "agent-skills-for-context-engineering": {
@@ -94,10 +94,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "MIT License - see LICENSE file for details.",
-   "head_sha": "58b55a8921758d13453b440704fb1b5b208c0b0e",
-   "head_date": "2026-10-01T05:58:33Z",
-   "pushed_at": "2026-10-01T05:58:33Z",
-   "stars": 18077,
+   "head_sha": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+   "head_date": "2026-11-27T00:05:24Z",
+   "pushed_at": "2026-11-27T00:05:25Z",
+   "stars": 18472,
    "html_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
   },
   "ai-act-skill": {
@@ -108,10 +108,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "MIT — see [LICENSE](LICENSE).",
-   "head_sha": "216506661fe6bf11a02e0e12396c98b65c736f69",
-   "head_date": "2026-08-09T09:26:07Z",
-   "pushed_at": "2026-08-09T09:26:24Z",
-   "stars": 4,
+   "head_sha": "01e716f0b75f2cb0fafe1870bf03fd4e52b9b82b",
+   "head_date": "2026-10-18T07:54:44Z",
+   "pushed_at": "2026-11-22T02:14:57Z",
+   "stars": 5,
    "html_url": "https://github.com/morellid/ai-act-skill"
   },
   "threat-modeling": {
@@ -119,13 +119,13 @@
    "archived": false,
    "disabled": false,
    "default_branch": "main",
-   "licence_spdx": "MIT",
+   "licence_spdx": "Apache-2.0",
    "licence_file": "LICENSE",
-   "licence_declared_in_readme": "MIT",
-   "head_sha": "db8a9f05560e573559ddf8d2f02a9395de04ee1b",
-   "head_date": "2026-10-05T21:38:48Z",
-   "pushed_at": "2026-10-05T21:38:50Z",
-   "stars": 47,
+   "licence_declared_in_readme": "Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).",
+   "head_sha": "b472e88b85c1b950b62a717ea720a7fec0dfce62",
+   "head_date": "2026-12-02T05:45:58Z",
+   "pushed_at": "2026-12-02T10:31:38Z",
+   "stars": 50,
    "html_url": "https://github.com/rjmurillo/ai-agents"
   },
   "intake-briefing": {
@@ -150,9 +150,9 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "2b6b07a48c85cf508d7164f1d779463c10d2f7a3",
-   "head_date": "2026-09-20T14:06:18Z",
-   "pushed_at": "2026-09-20T14:06:18Z",
+   "head_sha": "faaeab25cbd5e7175da8149e09a7d9e9dc76425a",
+   "head_date": "2026-11-05T21:42:16Z",
+   "pushed_at": "2026-11-05T21:42:16Z",
    "stars": 3,
    "html_url": "https://github.com/tecosodreaboutdigital/milestone-loc-tokens-ai-ledger"
   },
@@ -178,10 +178,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "MIT License — feel free to use, modify, and distribute.",
-   "head_sha": "dab9d16fbd9314448b319d112e99f497d7638d89",
-   "head_date": "2026-10-01T19:39:28Z",
-   "pushed_at": "2026-10-01T19:57:49Z",
-   "stars": 27299,
+   "head_sha": "fcd8e8c6657043b540e92665af2dff56237aa221",
+   "head_date": "2026-11-28T20:16:01Z",
+   "pushed_at": "2026-11-28T20:46:20Z",
+   "stars": 28322,
    "html_url": "https://github.com/OthmanAdi/planning-with-files"
   },
   "sensors-cli": {
@@ -195,7 +195,7 @@
    "head_sha": "204fc29c33539d6e57132440acf4954aeeac1568",
    "head_date": "2026-07-13T14:37:27Z",
    "pushed_at": "2026-07-16T17:21:12Z",
-   "stars": 25,
+   "stars": 27,
    "html_url": "https://github.com/birgitta410/sensors-cli"
   },
   "autoresearch": {
@@ -209,7 +209,7 @@
    "head_sha": "228791fb499afffb54b46200aca536f79142f117",
    "head_date": "2026-03-26T00:07:37Z",
    "pushed_at": "2026-03-26T00:07:37Z",
-   "stars": 97358,
+   "stars": 100930,
    "html_url": "https://github.com/karpathy/autoresearch"
   },
   "deepseek-harness": {
@@ -220,10 +220,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "[MIT](LICENSE)",
-   "head_sha": "5badb15009ae1756c3afe0ae0cef1faafc290ccc",
-   "head_date": "2026-10-03T03:48:13Z",
-   "pushed_at": "2026-10-03T06:02:48Z",
-   "stars": 243999,
+   "head_sha": "841f76d3c51966375ebed9b25512ebce4ac02079",
+   "head_date": "2026-11-28T11:40:37Z",
+   "pushed_at": "2026-11-28T12:36:09Z",
+   "stars": 289996,
    "html_url": "https://github.com/deepseek-ai/deepseek-harness"
   },
   "langgraph": {
@@ -234,10 +234,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "2d942085e214ef6b99b6f54ed4d544a7c7c5ac56",
-   "head_date": "2026-10-05T17:46:44Z",
-   "pushed_at": "2026-10-05T17:51:31Z",
-   "stars": 42744,
+   "head_sha": "a43e9586aea6886f0e447510c919e5befdc2f1eb",
+   "head_date": "2026-12-01T23:58:46Z",
+   "pushed_at": "2026-12-02T05:54:08Z",
+   "stars": 45702,
    "html_url": "https://github.com/langchain-ai/langgraph"
   },
   "agent-governance-toolkit": {
@@ -248,10 +248,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "This project is licensed under the [MIT License](LICENSE).",
-   "head_sha": "aa52fe11f10e4463881d7d716b55a96ee476a735",
-   "head_date": "2026-10-05T17:51:29Z",
-   "pushed_at": "2026-10-05T22:55:59Z",
-   "stars": 6392,
+   "head_sha": "fcb9590f729f788475b64b99b106148ae6d1e5d0",
+   "head_date": "2026-12-01T11:30:31Z",
+   "pushed_at": "2026-12-01T23:29:19Z",
+   "stars": 6636,
    "html_url": "https://github.com/microsoft/agent-governance-toolkit"
   },
   "presidio": {
@@ -262,10 +262,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "d8847904621733f4eaad4f9bd977b96a11325c90",
-   "head_date": "2026-10-04T11:07:17Z",
-   "pushed_at": "2026-10-04T11:07:18Z",
-   "stars": 11174,
+   "head_sha": "ab2dd2af2efca2b49a5025e4e04d741840ff7d57",
+   "head_date": "2026-11-28T15:37:10Z",
+   "pushed_at": "2026-11-28T15:37:12Z",
+   "stars": 12156,
    "html_url": "https://github.com/data-privacy-stack/presidio"
   },
   "spec-kit": {
@@ -276,10 +276,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "2dda047809dd17fa56200408ce0228a2cfe08be7",
-   "head_date": "2026-10-05T18:15:02Z",
-   "pushed_at": "2026-10-05T18:15:03Z",
-   "stars": 140261,
+   "head_sha": "eab9f1649e25a3c73bbe3e58d4de6028c5875daf",
+   "head_date": "2026-12-01T23:02:54Z",
+   "pushed_at": "2026-12-01T23:02:56Z",
+   "stars": 153414,
    "html_url": "https://github.com/github/spec-kit"
   },
   "dependency-cruiser": {
@@ -290,10 +290,10 @@
    "licence_spdx": "MIT",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "[MIT](LICENSE)",
-   "head_sha": "a210586ea2a3c0501153e4a39925cee325fe0b3f",
-   "head_date": "2026-10-01T20:07:36Z",
-   "pushed_at": "2026-10-01T20:08:37Z",
-   "stars": 7253,
+   "head_sha": "b71d288bc5ac7f379292ec0480ccd6111d2c6f80",
+   "head_date": "2026-12-01T20:53:01Z",
+   "pushed_at": "2026-12-02T07:32:38Z",
+   "stars": 7488,
    "html_url": "https://github.com/sverweij/dependency-cruiser"
   },
   "semgrep": {
@@ -304,10 +304,10 @@
    "licence_spdx": "LGPL-2.1",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "93eeef68950a615bc2c66c52a0155f3e73d2fd57",
-   "head_date": "2026-10-05T22:17:10Z",
-   "pushed_at": "2026-10-05T22:17:15Z",
-   "stars": 16888,
+   "head_sha": "5a88dfb9531ba73375514bd8c3d1d2be4e0e6600",
+   "head_date": "2026-11-30T21:40:42Z",
+   "pushed_at": "2026-12-02T00:04:02Z",
+   "stars": 18135,
    "html_url": "https://github.com/semgrep/semgrep"
   },
   "rekor": {
@@ -318,10 +318,10 @@
    "licence_spdx": "Apache-2.0",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "042eebef2115137aa5c5ffe7ecc92983f931c684",
-   "head_date": "2026-10-05T11:59:46Z",
-   "pushed_at": "2026-10-05T11:59:48Z",
-   "stars": 1215,
+   "head_sha": "f51ed9555c84604a07fc5efbe880a946f69bdcad",
+   "head_date": "2026-11-27T03:17:15Z",
+   "pushed_at": "2026-11-27T03:17:16Z",
+   "stars": 1241,
    "html_url": "https://github.com/sigstore/rekor"
   },
   "spire": {
@@ -332,10 +332,10 @@
    "licence_spdx": "Apache-2.0",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "eb3c6af4a51b962e88c0cb367f7e894d625ed4e2",
-   "head_date": "2026-10-02T07:19:17Z",
-   "pushed_at": "2026-10-02T07:44:32Z",
-   "stars": 2570,
+   "head_sha": "d510beba3caf5d3a4f48c7b1f23efad1aca47ac5",
+   "head_date": "2026-12-01T19:26:06Z",
+   "pushed_at": "2026-12-02T06:25:38Z",
+   "stars": 2646,
    "html_url": "https://github.com/spiffe/spire"
   },
   "langfuse": {
@@ -346,10 +346,10 @@
    "licence_spdx": "NOASSERTION",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": null,
-   "head_sha": "eadfff4d8d7b38e11c995b729977b8509fec74b3",
-   "head_date": "2026-10-05T19:15:11Z",
-   "pushed_at": "2026-10-05T21:29:52Z",
-   "stars": 35408,
+   "head_sha": "b1dab4e1f05707d08319da388782886aff083607",
+   "head_date": "2026-12-02T10:39:24Z",
+   "pushed_at": "2026-12-02T10:48:30Z",
+   "stars": 38104,
    "html_url": "https://github.com/langfuse/langfuse"
   },
   "awesome-harness-engineering": {
@@ -360,20 +360,20 @@
    "licence_spdx": "NOASSERTION",
    "licence_file": "LICENSE",
    "licence_declared_in_readme": "[CC0](LICENSE) — public domain dedication.",
-   "head_sha": "cc06822327ad85d632a3e0cc76b71241cacab993",
-   "head_date": "2026-10-05T09:12:47Z",
-   "pushed_at": "2026-10-05T09:12:49Z",
-   "stars": 4715,
+   "head_sha": "fcd66340c200454e5f11e7b20642afcd8aa6a96f",
+   "head_date": "2026-12-02T09:14:40Z",
+   "pushed_at": "2026-12-02T09:14:43Z",
+   "stars": 5285,
    "html_url": "https://github.com/ai-boost/awesome-harness-engineering"
   }
  },
  "skills": {
   "brainstorming": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/brainstorming/SKILL.md",
    "local_sha256": "851ec4c6fcf248e1",
-   "upstream_sha256": "851ec4c6fcf248e1",
+   "upstream_sha256": "110366dea1e3b09c",
    "candidates": 1,
    "audit": {
     "contains_scripts": true,
@@ -411,10 +411,10 @@
   },
   "executing-plans": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/executing-plans/SKILL.md",
    "local_sha256": "723127f11e538cf8",
-   "upstream_sha256": "723127f11e538cf8",
+   "upstream_sha256": "9a5c6d1ca75b4d04",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -462,10 +462,10 @@
   },
   "requesting-code-review": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/requesting-code-review/SKILL.md",
    "local_sha256": "2c49062af95e7714",
-   "upstream_sha256": "2c49062af95e7714",
+   "upstream_sha256": "1a235acf066f4ee3",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -479,10 +479,10 @@
   },
   "subagent-driven-development": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/subagent-driven-development/SKILL.md",
    "local_sha256": "ae460102a83225ed",
-   "upstream_sha256": "ae460102a83225ed",
+   "upstream_sha256": "df2bcd230bde6cf5",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -496,10 +496,10 @@
   },
   "systematic-debugging": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/systematic-debugging/SKILL.md",
    "local_sha256": "9080c23db452715d",
-   "upstream_sha256": "9080c23db452715d",
+   "upstream_sha256": "a9a79740379b1d42",
    "candidates": 1,
    "audit": {
     "contains_scripts": true,
@@ -601,10 +601,10 @@
   },
   "writing-skills": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/writing-skills/SKILL.md",
    "local_sha256": "0ce7098d217dddf4",
-   "upstream_sha256": "0ce7098d217dddf4",
+   "upstream_sha256": "67222569684b34ee",
    "candidates": 1,
    "audit": {
     "contains_scripts": true,
@@ -620,10 +620,10 @@
   },
   "diagnosing-superpowers": {
    "collection": "superpowers",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/diagnosing-superpowers/SKILL.md",
    "local_sha256": "1ea660d311d979e3",
-   "upstream_sha256": "1ea660d311d979e3",
+   "upstream_sha256": "0cd431d0ccd58724",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -637,10 +637,10 @@
   },
   "claude-handoff": {
    "collection": "mattpocock-skills",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/in-progress/claude-handoff/SKILL.md",
    "local_sha256": "1294e18a57c0fabd",
-   "upstream_sha256": "1294e18a57c0fabd",
+   "upstream_sha256": "9b92ea23b0d3808e",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -671,10 +671,10 @@
   },
   "handoff": {
    "collection": "mattpocock-skills",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/productivity/handoff/SKILL.md",
    "local_sha256": "e41f614544eea834",
-   "upstream_sha256": "e41f614544eea834",
+   "upstream_sha256": "6c73a2e669b6531a",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -688,10 +688,10 @@
   },
   "research": {
    "collection": "mattpocock-skills",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/engineering/research/SKILL.md",
    "local_sha256": "cba55b70f2bf00b0",
-   "upstream_sha256": "cba55b70f2bf00b0",
+   "upstream_sha256": "f6733c937d5ba217",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -722,10 +722,10 @@
   },
   "teach": {
    "collection": "mattpocock-skills",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/productivity/teach/SKILL.md",
    "local_sha256": "b9344e8c37f29dbb",
-   "upstream_sha256": "b9344e8c37f29dbb",
+   "upstream_sha256": "d3ffd009cd38d808",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -892,10 +892,10 @@
   },
   "ai-slop-cleaner": {
    "collection": "ai-slop-cleaner",
-   "status": "identical",
+   "status": "differs",
    "path": "skills/ai-slop-cleaner/SKILL.md",
    "local_sha256": "d5ecf1c83af9f7d4",
-   "upstream_sha256": "d5ecf1c83af9f7d4",
+   "upstream_sha256": "cd39933836b45643",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -909,10 +909,10 @@
   },
   "humanizer": {
    "collection": "humanizer",
-   "status": "identical",
+   "status": "differs",
    "path": "SKILL.md",
    "local_sha256": "9d197dc6a6f33277",
-   "upstream_sha256": "9d197dc6a6f33277",
+   "upstream_sha256": "2b9e7dedcecbfe25",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -981,10 +981,10 @@
   },
   "ai-act-skill": {
    "collection": "ai-act-skill",
-   "status": "identical",
+   "status": "differs",
    "path": "SKILL.md",
    "local_sha256": "97d879d6fa032002",
-   "upstream_sha256": "97d879d6fa032002",
+   "upstream_sha256": "4fea3fb4b97e1f9d",
    "candidates": 1,
    "audit": {
     "contains_scripts": false,
@@ -998,11 +998,11 @@
   },
   "threat-modeling": {
    "collection": "threat-modeling",
-   "status": "identical",
-   "path": ".claude/skills/threat-modeling/SKILL.md",
+   "status": "differs",
+   "path": "src/muse/skills/threat-modeling/SKILL.md",
    "local_sha256": "08f4e40f1c57c8a4",
-   "upstream_sha256": "08f4e40f1c57c8a4",
-   "candidates": 3,
+   "upstream_sha256": "38c1e5f62ff98723",
+   "candidates": 6,
    "audit": {
     "contains_scripts": true,
     "script_files": [
@@ -1036,10 +1036,10 @@
   },
   "milestone-loc-tokens-ai-ledger": {
    "collection": "milestone-loc-tokens-ai-ledger",
-   "status": "identical",
+   "status": "differs",
    "path": "SKILL.md",
    "local_sha256": "383169bb379a392f",
-   "upstream_sha256": "383169bb379a392f",
+   "upstream_sha256": "8d11fb56fa819a99",
    "candidates": 1,
    "audit": {
     "contains_scripts": true,

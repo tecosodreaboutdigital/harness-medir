@@ -473,7 +473,7 @@ p code{
 
 <p class="deck">Na parte 1, uma diretora de operações descobriu que tinha contratado um trabalhador sem processo, sem alçada e sem auditoria. Ela corrigiu metade do problema. Esta parte é sobre a outra metade, que é a que quase ninguém constrói.</p>
 
-<p class="byline">Fernando Teco Sodré · Outubro de 2026 · Leitura de 29 minutos</p>
+<p class="byline">Fernando Teco Sodré · Dezembro de 2026 · Leitura de 30 minutos</p>
 
 <nav class="toc">
   <p>Neste artigo</p>
@@ -509,6 +509,8 @@ p code{
 <p>É exatamente aqui que a parte 1 termina e esta começa. Ela saiu de N0 e chegou em N1, nas <a href="harness-p1.html#pt-faixas">faixas de autonomia</a>: agora existe guia. O que ainda não existe é verificador.</p>
 
 <blockquote><p>Pedir ao sistema que siga uma regra não é a mesma coisa que verificar se ela foi seguida. Um é instrução. O outro é portão. E sem portão, um guia é uma recomendação muito bem escrita.</p></blockquote>
+
+<p>A distância aparece até em ferramentas feitas por quem conhece bem o problema. Um estudo de 2026 sobre o código-fonte de onze harnesses de programação encontrou uma ferramenta cuja descrição avisava ao modelo que a edição falharia se o arquivo não tivesse sido lido antes, enquanto o código da ferramenta não guardava nenhum registro do que tinha sido lido (<a class="src" href="harness-sources.html#pt-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">o estudo</a>). A frase prometia um portão que não existia. O veredito do próprio estudo é que o texto do prompt expressa um desejo de comportamento, não um mecanismo.</p>
 
 <p>O <a href="harness-p1.html#pt-medir">ciclo MEDIR</a> organizou os cinco passos na parte 1. Esta parte percorre três deles em detalhe, que são onde a instrumentação mora: Equipar, Delegar e Inspecionar. Mapear já foi tratado, porque contrato de tarefa é o assunto inteiro da parte 1. Reforçar aparece no fim, porque só faz sentido depois que existe o que reforçar.</p>
 
@@ -569,7 +571,7 @@ p code{
 
 <p>A regra de investimento é simples e economiza muito dinheiro: <strong>o que puder ser verificado de forma dura, verifique de forma dura</strong>. Julgamento é caro, lento e não determinístico, e deve ser reservado ao que a verificação dura não alcança, que é o campo semântico.</p>
 
-<p>Um achado de um estudo de 2026 sobre o código-fonte de onze harnesses de programação aponta na mesma direção: ao longo do primeiro semestre, a política de comportamento saiu da prosa do prompt e foi para a configuração (<a class="src" href="harness-sources.html#pt-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">o estudo</a>). O que pode ser imposto deixa de ser pedido numa frase.</p>
+<p>Um achado de um estudo de 2026 sobre o código-fonte de onze harnesses de programação aponta na mesma direção: ao longo do primeiro semestre, a política de comportamento saiu da prosa do prompt e foi para a configuração (<a class="src" href="harness-sources.html#pt-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">o estudo</a>). O que pode ser imposto deixa de ser pedido numa frase. <a class="src" href="harness-sources.html#pt-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 de fevereiro de 2026.">A equipe da OpenAI</a> descreve o mesmo movimento de dentro de um projeto: as regras de arquitetura são "enforced mechanically via custom linters (Codex-generated, of course!) and structural tests", impostas por linters próprios e testes estruturais, e, como os linters são dela, as mensagens de erro são escritas para dizer ao agente como consertar o que ele quebrou.</p>
 
 <p>Existe também um efeito de custo que mudou recentemente. Verificação automática sempre existiu e sempre foi subutilizada, porque configurar regras dava trabalho demais para o retorno. <a class="src" href="harness-sources.html#pt-src-bockeler-sensors" data-tip="Birgitta Böckeler, Thoughtworks. Maintainability sensors for coding agents, martinfowler.com, 2026.">Böckeler</a> observa que a balança virou: hoje é barato pedir ao próprio sistema que escreva as regras e os scripts de conferência, o que derruba o custo de entrada, enquanto o benefício subiu, porque essas verificações pegam justamente os erros típicos de máquina que um humano não cometeria.</p>
 
@@ -590,6 +592,8 @@ p code{
 <blockquote><p>Janela de contexto é memória volátil. Sistema de arquivos é disco. Tudo o que importa vai para o disco.</p></blockquote>
 
 <p>Na prática, isso significa manter fora da conversa três coisas: o plano com as etapas e o que já foi concluído, as decisões tomadas e por quê, e o registro do que foi feito em cada sessão. A sessão seguinte lê esses arquivos, entende onde parou e avança. É o estado real do trabalho, não uma recontagem da conversa anterior.</p>
+
+<p><a class="src" href="harness-sources.html#pt-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 de fevereiro de 2026.">A equipe da OpenAI</a>, que construiu um produto com código escrito inteiramente por agentes, dá nome à propriedade que tudo isso produz: o trabalho precisa ser legível para o agente. "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist": do ponto de vista do agente, o que ele não consegue acessar enquanto trabalha simplesmente não existe. Uma decisão tomada num chat, um documento guardado em outro lugar ou uma regra que mora na cabeça de alguém é, para o agente, uma regra que nunca foi feita.</p>
 
 <p>Manter o trabalho fora da conversa importa também porque toda forma de encurtar uma conversa é uma decisão sem volta. O relato da Anthropic sobre seus managed agents diz que compactação, notas de memória e poda envolvem escolhas irreversíveis sobre o que guardar, e por isso mantém a sessão inteira como um log separado, só de acréscimo (<a class="src" href="harness-sources.html#pt-src-managed-agents" data-tip="Anthropic, Scaling Managed Agents, anthropic.com, 2026.">o texto</a>).</p>
 
@@ -1065,7 +1069,7 @@ Bandeiras vermelhas:
 
 <p class="deck">In part 1, an operations director discovered she had hired a worker with no process, no authority limits and no audit trail. She fixed half the problem. This part is about the other half, the one almost nobody builds.</p>
 
-<p class="byline">Fernando Teco Sodré · October 2026 · 30 minute read</p>
+<p class="byline">Fernando Teco Sodré · December 2026 · 31 minute read</p>
 
 <nav class="toc">
   <p>In this article</p>
@@ -1101,6 +1105,8 @@ Bandeiras vermelhas:
 <p>This is exactly where part 1 ends and this one begins. She moved from N0 to N1, on the <a href="harness-p1.html#en-levels">autonomy tiers</a>: a guide now exists. What still does not exist is a sensor.</p>
 
 <blockquote><p>Asking a system to follow a rule is not the same thing as checking whether it did. One is an instruction. The other is a gate. And without a gate, a guide is a very well written recommendation.</p></blockquote>
+
+<p>The gap shows up even in tools built by people who know it well. A 2026 source-code study of eleven coding harnesses found a tool whose description told the model that an edit would fail unless the file had been read first, while the tool's code kept no record of what had been read (<a class="src" href="harness-sources.html#en-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">the study</a>). The sentence promised a gate that did not exist. The study's own verdict is that the text of a prompt states a wish about behaviour, not a mechanism.</p>
 
 <p>The <a href="harness-p1.html#en-medir">MEDIR cycle</a> laid out the five steps in part 1. This part walks through three of them in detail, the ones where instrumentation actually lives: Equip, Delegate and Inspect. Map was already covered, because the task contract is the whole subject of part 1. Reinforce comes at the end, because it only makes sense once there is something to reinforce.</p>
 
@@ -1161,7 +1167,7 @@ Bandeiras vermelhas:
 
 <p>The investment rule is simple and saves a great deal of money: <strong>whatever can be verified hard, verify hard</strong>. Judgement is expensive, slow and non-deterministic, and should be reserved for what hard verification cannot reach, which is the semantic ground.</p>
 
-<p>One finding from a 2026 source-code study of eleven coding harnesses points the same way: over the first half of the year, behavioural policy moved out of prompt prose and into configuration (<a class="src" href="harness-sources.html#en-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">the study</a>). What can be enforced stops being asked for in a sentence.</p>
+<p>One finding from a 2026 source-code study of eleven coding harnesses points the same way: over the first half of the year, behavioural policy moved out of prompt prose and into configuration (<a class="src" href="harness-sources.html#en-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">the study</a>). What can be enforced stops being asked for in a sentence. <a class="src" href="harness-sources.html#en-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 February 2026.">OpenAI's team</a> describes the same move from inside one project: its architectural rules are "enforced mechanically via custom linters (Codex-generated, of course!) and structural tests", and because the lints are its own, their error messages are written to tell the agent how to repair what it broke.</p>
 
 <p>There is also a cost effect that has recently shifted. Automated verification always existed and was always under-used, because setting up rules cost more effort than the return justified. <a class="src" href="harness-sources.html#en-src-bockeler-sensors" data-tip="Birgitta Bockeler, Thoughtworks. Maintainability sensors for coding agents, martinfowler.com, 2026.">Böckeler</a> observes that the balance has flipped: today it is cheap to ask the system itself to write the rules and the checking scripts, which drives the cost of entry down, while the benefit has gone up, because these checks catch precisely the typical machine mistakes a human would not make.</p>
 
@@ -1182,6 +1188,8 @@ Bandeiras vermelhas:
 <blockquote><p>The context window is volatile memory. The file system is disk. Everything that matters goes to disk.</p></blockquote>
 
 <p>In practice, this means keeping three things out of the conversation: the plan with its steps and what has already been completed, the decisions made and why, and the record of what happened in each session. The next session reads these files, understands where it left off, and moves forward. It is not a recap of the previous conversation, it is the real state of the work.</p>
+
+<p><a class="src" href="harness-sources.html#en-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 February 2026.">OpenAI's team</a>, which built a product whose code was written entirely by agents, names the property all of this adds up to: the work has to be legible to the agent. "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist." A decision taken in a chat thread, a document kept somewhere else or a rule that lives in someone's head is, for the agent, a rule that was never made.</p>
 
 <p>Keeping the work outside the conversation also matters because every way of shrinking a conversation is a one-way decision. Anthropic's account of its managed agents says that compaction, memory notes and trimming all involve irreversible choices about what to keep, which is why it keeps the full session as a separate append-only log (<a class="src" href="harness-sources.html#en-src-managed-agents" data-tip="Anthropic, Scaling Managed Agents, anthropic.com, 2026.">the post</a>).</p>
 
@@ -1656,7 +1664,7 @@ Red flags:
 
 <p class="deck">En la parte 1, una directora de operaciones descubrió que había contratado a un trabajador sin proceso, sin límite de autoridad y sin auditoría. Corrigió la mitad del problema. Esta parte trata de la otra mitad, la que casi nadie construye.</p>
 
-<p class="byline">Fernando Teco Sodré · Octubre de 2026 · Lectura de 31 minutos</p>
+<p class="byline">Fernando Teco Sodré · Diciembre de 2026 · Lectura de 32 minutos</p>
 
 <nav class="toc">
   <p>En este artículo</p>
@@ -1692,6 +1700,8 @@ Red flags:
 <p>Aquí es exactamente donde termina la parte 1 y empieza esta. Pasó de N0 a N1, en las <a href="harness-p1.html#es-niveles">bandas de autonomía</a>: ahora existe una guía. Lo que todavía no existe es un sensor.</p>
 
 <blockquote><p>Pedirle a un sistema que siga una regla no es lo mismo que verificar si la siguió. Una cosa es una instrucción. La otra es una puerta. Y sin puerta, una guía es una recomendación muy bien escrita.</p></blockquote>
+
+<p>La distancia aparece incluso en herramientas hechas por quienes conocen bien el problema. Un estudio de 2026 sobre el código fuente de once harnesses de programación encontró una herramienta cuya descripción le avisaba al modelo que la edición fallaría si el archivo no se había leído antes, mientras el código de la herramienta no guardaba ningún registro de lo leído (<a class="src" href="harness-sources.html#es-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">el estudio</a>). La frase prometía una puerta que no existía. El veredicto del propio estudio es que el texto del prompt expresa un deseo de comportamiento, no un mecanismo.</p>
 
 <p>El <a href="harness-p1.html#es-medir">ciclo MEDIR</a> organizó los cinco pasos en la parte 1. Esta parte recorre tres de ellos en detalle, los que son donde vive la instrumentación: Equipar, Delegar e Inspeccionar. Mapear ya se trató, porque el contrato de la tarea es el tema entero de la parte 1. Reforzar aparece al final, porque solo tiene sentido una vez que existe algo que reforzar.</p>
 
@@ -1752,7 +1762,7 @@ Red flags:
 
 <p>La regla de inversión es simple y ahorra mucho dinero: <strong>lo que se pueda verificar de forma dura, verifícalo de forma dura</strong>. El juicio es caro, lento y no determinista, y debe reservarse para lo que la verificación dura no alcanza, que es el terreno semántico.</p>
 
-<p>Un hallazgo de un estudio de 2026 sobre el código fuente de once harnesses de programación apunta en la misma dirección: durante el primer semestre, la política de comportamiento salió de la prosa del prompt y pasó a la configuración (<a class="src" href="harness-sources.html#es-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">el estudio</a>). Lo que se puede imponer deja de pedirse en una frase.</p>
+<p>Un hallazgo de un estudio de 2026 sobre el código fuente de once harnesses de programación apunta en la misma dirección: durante el primer semestre, la política de comportamiento salió de la prosa del prompt y pasó a la configuración (<a class="src" href="harness-sources.html#es-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">el estudio</a>). Lo que se puede imponer deja de pedirse en una frase. <a class="src" href="harness-sources.html#es-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 de febrero de 2026.">El equipo de OpenAI</a> describe el mismo movimiento desde dentro de un proyecto: sus reglas de arquitectura están "enforced mechanically via custom linters (Codex-generated, of course!) and structural tests", impuestas por linters propios y pruebas estructurales, y, como los linters son suyos, los mensajes de error se escriben para decirle al agente cómo reparar lo que rompió.</p>
 
 <p>También existe un efecto de costo que cambió hace poco. La verificación automática siempre existió y siempre estuvo subutilizada, porque configurar reglas costaba más trabajo del que el retorno justificaba. <a class="src" href="harness-sources.html#es-src-bockeler-sensors" data-tip="Birgitta Böckeler, Thoughtworks. Maintainability sensors for coding agents, martinfowler.com, 2026.">Böckeler</a> observa que la balanza se invirtió: hoy es barato pedirle al propio sistema que escriba las reglas y los scripts de verificación, lo que hunde el costo de entrada, mientras el beneficio subió, porque esas verificaciones detectan justo los errores típicos de máquina que un humano no cometería.</p>
 
@@ -1773,6 +1783,8 @@ Red flags:
 <blockquote><p>La ventana de contexto es memoria volátil. El sistema de archivos es disco. Todo lo que importa va al disco.</p></blockquote>
 
 <p>En la práctica, esto significa mantener fuera de la conversación tres cosas: el plan con sus etapas y lo que ya se completó, las decisiones tomadas y por qué, y el registro de lo que se hizo en cada sesión. La sesión siguiente lee esos archivos, entiende dónde se quedó y avanza. No es un resumen de la conversación anterior, es el estado real del trabajo.</p>
+
+<p><a class="src" href="harness-sources.html#es-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 de febrero de 2026.">El equipo de OpenAI</a>, que construyó un producto con código escrito íntegramente por agentes, le pone nombre a la propiedad que todo esto produce: el trabajo tiene que ser legible para el agente. "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist": desde el punto de vista del agente, lo que no puede consultar mientras trabaja simplemente no existe. Una decisión tomada en un chat, un documento guardado en otro lugar o una regla que vive en la cabeza de alguien es, para el agente, una regla que nunca se hizo.</p>
 
 <p>Mantener el trabajo fuera de la conversación importa también porque toda forma de acortar una conversación es una decisión sin vuelta. El relato de Anthropic sobre sus managed agents dice que la compactación, las notas de memoria y la poda implican elecciones irreversibles sobre qué conservar, y por eso mantiene la sesión completa como un log aparte, de solo anexado (<a class="src" href="harness-sources.html#es-src-managed-agents" data-tip="Anthropic, Scaling Managed Agents, anthropic.com, 2026.">la publicación</a>).</p>
 

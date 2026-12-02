@@ -43,6 +43,8 @@ La regla que impone es estrecha y verificable: antes de instalar, recomendar o b
 
 `AGENTS.md` no reemplaza este README, opera sobre él. Lee este archivo para entender el proyecto. Apunta a un agente hacia `AGENTS.md` para que actúe en tu nombre dentro de él.
 
+La propiedad a la que esto sirve tiene nombre en el relato de OpenAI sobre construir un producto entero con agentes: legibilidad para el agente. "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist", desde el punto de vista del agente, lo que no puede consultar mientras trabaja no existe ([Lopopolo, OpenAI, 11 de febrero de 2026](https://openai.com/index/harness-engineering/)). Lo que un agente necesita para actuar bien aquí está escrito en este repositorio, versionado, donde puede leerlo, y no guardado en una conversación que nunca vio.
+
 ---
 
 ## Instalación

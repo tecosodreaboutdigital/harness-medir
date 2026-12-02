@@ -49,19 +49,19 @@ Nueve colecciones, treinta y siete skills, todas MIT. Una de ellas, la guía ins
 **threat-modeling:** threat-modeling. **Instalación parcial, dicho con honestidad:** esta skill vive dentro de `rjmurillo/ai-agents`, una colección personal mucho más grande; solo se copió la carpeta `threat-modeling` (`SKILL.md`, `references/`, `scripts/`, `templates/`). Los tres scripts incluidos (`generate_threat_matrix.py`, `generate_mitigation_roadmap.py`, `validate_threat_model.py`) usan solo biblioteca estándar, auditados abajo.
 
 
-**Procedencia, leída en cada origen el 5 de octubre de 2026.** Ninguno de los nueve orígenes está archivado. Las copias instaladas nunca registraron el commit del que vinieron, así que el `SKILL.md` de cada skill se comparó con la rama predeterminada del origen ese día (`build/check_upstream.py`, resultado en `sources/upstream.json`). "Difieren" significa que el origen cambió después de instalar la skill aquí; no hay forma de saber cuánto se quedó atrás la copia. En la primera lectura de ese día, de las 38 skills instaladas 26 eran idénticas y 12 diferían; tras la reinstalación registrada abajo, las 39 (las 37 de terceros y las dos propias del proyecto) son idénticas, leídas de nuevo a las 23:43 UTC.
+**Procedencia, leída en cada origen el 2 de diciembre de 2026.** Ninguno de los nueve orígenes está archivado. Las copias instaladas nunca registraron el commit del que vinieron, así que el `SKILL.md` de cada skill se comparó con la rama predeterminada del origen ese día (`build/check_upstream.py`, resultado en `sources/upstream.json`). "Difieren" significa que el origen cambió después de instalar la skill aquí; no hay forma de saber cuánto se quedó atrás la copia. El 5 de octubre de 2026, tras la reinstalación registrada abajo, las 39 skills instaladas (las 37 de terceros y las dos propias del proyecto) eran idénticas a las del origen. El 2 de diciembre, 23 son idénticas y 16 difieren: en los términos de `AGENTS.md`, esas 16 copias están *atrasadas*. No se devolvieron al texto del origen en esta ronda, porque instalar requiere la confirmación del operador. Un origen cambió de licencia: `rjmurillo/ai-agents`, donde vive `threat-modeling`, pasó de MIT a Apache-2.0 el 24 de noviembre de 2026 (commit `161cf5a`). La copia instalada aquí se tomó cuando el repositorio era MIT, el 10 de septiembre y de nuevo el 5 de octubre, así que sigue bajo MIT; una reinstalación desde el origen de hoy vendría bajo Apache-2.0, con su archivo NOTICE.
 
-| Colección | Licencia en el origen | Último commit en el origen | SKILL.md instalado contra el del origen |
+| Colección | Licencia en el origen | Último commit en el origen | SKILL.md instalado frente al del origen |
 |---|---|---|---|
-| superpowers | MIT | 2026-09-25 | 15 idéntico(s) |
-| mattpocock/skills | MIT | 2026-10-05 | 12 idéntico(s) |
-| c4-skills | MIT | 2026-04-26 | 2 idéntico(s) |
-| Karpathy-inspired guide | MIT declarada solo en el README, **sin archivo LICENSE** | 2026-04-20 | 1 idéntico(s) |
-| ai-slop-cleaner | MIT | 2026-10-03 | 1 idéntico(s) |
-| humanizer | MIT | 2026-09-28 | 1 idéntico(s) |
-| Agent Skills for Context Engineering | MIT | 2026-10-01 | 3 idéntico(s) |
-| ai-act-skill | MIT | 2026-08-09 | 1 idéntico(s) |
-| threat-modeling | MIT | 2026-10-04 | 1 idéntico(s) |
+| superpowers | MIT | 2026-11-03 | 8 idénticas, 7 difieren |
+| mattpocock/skills | MIT | 2026-11-30 | 8 idénticas, 4 difieren |
+| c4-skills | MIT | 2026-04-26 | 2 idénticas |
+| Guía inspirada en Karpathy | MIT declarada solo en el README, **sin archivo LICENSE** | 2026-04-20 | 1 idéntica |
+| ai-slop-cleaner | MIT | 2026-12-01 | 1 difiere |
+| humanizer | MIT | 2026-11-19 | 1 difiere |
+| Agent Skills for Context Engineering | MIT | 2026-11-27 | 3 idénticas |
+| ai-act-skill | MIT | 2026-10-18 | 1 difiere |
+| threat-modeling | Apache-2.0 desde el 24 de noviembre de 2026 (MIT al instalarla) | 2026-12-02 | 1 difiere |
 ---
 
 ## Las skills propias del proyecto

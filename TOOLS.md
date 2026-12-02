@@ -49,19 +49,19 @@ Nine collections, thirty-seven skills, all MIT. One of them, the Karpathy-inspir
 **threat-modeling:** threat-modeling. **Scoped install, stated honestly:** this skill lives inside `rjmurillo/ai-agents`, a much larger personal collection; only the `threat-modeling` folder (`SKILL.md`, `references/`, `scripts/`, `templates/`) was copied. The three bundled scripts (`generate_threat_matrix.py`, `generate_mitigation_roadmap.py`, `validate_threat_model.py`) are standard-library only, audited below.
 
 
-**Provenance, read from each origin on 5 October 2026.** None of the nine origins is archived. The installed copies never recorded the commit they came from, so each skill's `SKILL.md` was compared with the origin's default branch that day (`build/check_upstream.py`, result in `sources/upstream.json`). "Differ" means the origin changed after the skill was installed here; how far behind the copy is cannot be known. On the first reading that day, of the 38 installed skills 26 were identical and 12 differed; after the reinstall logged below, all 39 (the 37 third-party skills and the project's own two) are identical, read again at 23:43 UTC.
+**Provenance, read from each origin on 2 December 2026.** None of the nine origins is archived. The installed copies never recorded the commit they came from, so each skill's `SKILL.md` was compared with the origin's default branch that day (`build/check_upstream.py`, result in `sources/upstream.json`). "Differ" means the origin changed after the skill was installed here; how far behind the copy is cannot be known. On 5 October 2026, after the reinstall logged below, all 39 installed skills (the 37 third-party skills and the project's own two) were identical to their origins. On 2 December, 23 are identical and 16 differ: in the terms of `AGENTS.md`, those 16 copies are *behind*. They were not brought back to the origin's text in this round, because installing needs the operator's confirmation. One origin changed licence: `rjmurillo/ai-agents`, home of `threat-modeling`, moved from MIT to Apache-2.0 on 24 November 2026 (commit `161cf5a`). The copy installed here was taken while the repository was MIT, on 10 September and again on 5 October, so it stays under MIT; a reinstall from today's origin would come under Apache-2.0, with its NOTICE file.
 
 | Collection | Licence at the origin | Last commit at the origin | Installed SKILL.md against the origin's |
 |---|---|---|---|
-| superpowers | MIT | 2026-09-25 | 15 identical |
-| mattpocock/skills | MIT | 2026-10-05 | 12 identical |
+| superpowers | MIT | 2026-11-03 | 8 identical, 7 differ |
+| mattpocock/skills | MIT | 2026-11-30 | 8 identical, 4 differ |
 | c4-skills | MIT | 2026-04-26 | 2 identical |
 | Karpathy-inspired guide | MIT declared in the README only, **no LICENSE file** | 2026-04-20 | 1 identical |
-| ai-slop-cleaner | MIT | 2026-10-03 | 1 identical |
-| humanizer | MIT | 2026-09-28 | 1 identical |
-| Agent Skills for Context Engineering | MIT | 2026-10-01 | 3 identical |
-| ai-act-skill | MIT | 2026-08-09 | 1 identical |
-| threat-modeling | MIT | 2026-10-04 | 1 identical |
+| ai-slop-cleaner | MIT | 2026-12-01 | 1 differs |
+| humanizer | MIT | 2026-11-19 | 1 differs |
+| Agent Skills for Context Engineering | MIT | 2026-11-27 | 3 identical |
+| ai-act-skill | MIT | 2026-10-18 | 1 differs |
+| threat-modeling | Apache-2.0 since 24 November 2026 (MIT when installed) | 2026-12-02 | 1 differs |
 ---
 
 ## The project's own skills

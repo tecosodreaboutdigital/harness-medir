@@ -43,6 +43,8 @@ The rule it enforces is narrow and testable: before any agent installs, recommen
 
 `AGENTS.md` does not replace this README, it operates on top of it. Read this file to understand the project. Point an agent at `AGENTS.md` to have it act on your behalf inside it.
 
+The property this serves has a name in OpenAI's account of building a product entirely with agents: legibility to the agent. "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist" ([Lopopolo, OpenAI, 11 February 2026](https://openai.com/index/harness-engineering/)). Whatever an agent needs to act well here is written down in this repository, versioned, where it can read it, and not left in a conversation it never saw.
+
 ---
 
 ## Installation

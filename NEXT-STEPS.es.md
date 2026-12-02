@@ -120,6 +120,12 @@ Dos cosas que el relato también señaló como ya funcionando según lo previsto
 
 **Decisiones abiertas cerradas, 5 de octubre de 2026.** La caja de anotación de D5 se ensanchó (152 a 172) en todos los idiomas; "homologador" queda en portugués y "certificador" en español, escrito en `STANDARDS`; doce skills instaladas que se habían quedado atrás de sus orígenes volvieron al texto del origen, en `~/.claude/skills` y en `.claude/skills`, tras declarar el estado en vivo de cada origen y con la confirmación explícita del operador (eran doce, no catorce como decía una nota anterior); y `diagnosing-superpowers` se instaló en ambos lugares. Una segunda lectura encontró las 39 skills instaladas idénticas a sus orígenes. Nada de esas skills figura como usado (ver `TOOLS.md`). `build/generate_toolkit_manifest.py` ya no se rompe cuando cambia el número de skills en un título de `TOOLS.md`.
 
+---
+
+## Completado el 2 de diciembre de 2026
+
+**Ola 0 del segundo plan de acción: higiene y fuentes.** El plan (`docs/harness-medir-plano-v2-02Dez.pt.md`, ver ítem 8) enumera veinte fuentes; todas se abrieron de nuevo en su propia dirección, por cuatro agentes de lectura en paralelo, antes de que ninguna entre en una página, y se registraron en `sources/inventory.md` con estado y nota. La lectura corrigió el plan en varios puntos, y el inventario prevalece cuando ambos discrepan: S17 es del 3 de octubre y el 18 de noviembre de 2026, no del 6 de octubre y el 19 de noviembre; HarnessTax es de UC Berkeley con Arena, no solo de Berkeley, y el 71% y las pruebas de significancia son de Tunguz, no del estudio; el 30% de CooperBench compara dos agentes con un agente que hace ambas funcionalidades, no con cada agente solo; el +80,8% y el 39% a 70% del estudio de Google pertenecen cada uno a un solo benchmark, y la versión publicada está en Nature Machine Intelligence con otro título; Self-Harness oculta el conjunto reservado a quien propone, pero lo usa en la puerta de aceptación; el 50,0% y el 54,3% de SoL-Pi son frente a los harnesses nativos, en el pie de una figura; S18 tiene un estudio que apunta en sentido contrario en el costo (Arjmandi) y uno que no es independiente de HarnessTax (Park et al.). Ocho fuentes entraron en `harness-sources.html` (SRC.01). `build/check_upstream.py` se ejecutó de nuevo (TK.03): nada archivado, `rjmurillo/ai-agents` pasó de MIT a Apache-2.0 el 24 de noviembre, y dieciséis skills instaladas están ahora atrasadas respecto de sus orígenes, sin reinstalar porque eso requiere la confirmación del operador; el script además dejó de registrar una lectura de licencia fallida como "sin archivo de licencia". La ficha de holdfast ya no dice que no depende de la red (TK.08). `STATUS.md` se llevó al 2 de diciembre (PND.03). PND.01, si MEDIR es anterior a un artículo del 29 de agosto que se superpone con la Parte 1, espera las fechas del autor.
+
 ## 1. Escribir la parte 3, hecho
 
 **Estado: escrita y publicada en `harness-p3.html`, en los tres idiomas.** Las nueve secciones de abajo están todas en el cuerpo (`build/body_p3_en.html`, `_pt.html`, `_es.html`), con los cinco diagramas incorporados y traducidos por completo (incluida cada etiqueta de SVG, verificada renderizando cada diagrama aislado en los tres idiomas, sin desborde, sin superposición), los artefactos de matriz de autoridad y esquema de recibo en el texto, las dos obligaciones de honestidad honradas, y el arco del personaje de Air Canada cerrándose en la sección 9. Los conteos de palabras quedan cercanos entre los tres (EN 5.131, PT 5.468, ES 5.676), consistente con una traducción real y no un resumen. Se mantiene abajo como registro de seguimiento.
@@ -246,11 +252,23 @@ Planteado y cerrado el 20 de septiembre de 2026. El autor decidió que los token
 
 ---
 
-## 7. Aplicar la especificación consolidada de cambios, en curso
+## 7. Aplicar la especificación consolidada de cambios, hecho
 
 Abierto el 5 de octubre de 2026. `docs/harness-medir-mudancas-consolidadas 05Out.md` enumera 147 cambios, 46 de prioridad alta, en nueve olas ordenadas para que cada una use lo que la anterior dejó listo (sección 9 de ese documento). La ola 1, primero los sensores (`BLD.01` a `BLD.05`), se cerró el 5 de octubre de 2026, ver arriba. Las olas 2 (higiene y hechos erróneos), 3 (bibliografía), 4 (guía compacta y skills), 5 (playbook), 6 (diagramas) y 7 (Partes 2 y 3, salvo los tres ítems retenidos arriba), 8 (Partes 1 y 4 y glosario) y 9 (sitio y diario) se cerraron el 5 de octubre de 2026. De las nueve olas no queda nada salvo los ítems retenidos y listados arriba. Cada ola termina con el checklist de la sección 9 de la especificación, y los hallazgos conocidos en `build/check_known.json` miden el progreso: la lista tiene que llegar a vacía, o cada entrada restante tiene que llevar una razón escrita.
 
 **Listo cuando:** cada punto de la especificación esté aplicado o registrado como rechazado con razón, y `build/check_known.json` no tenga ninguna entrada sin una.
+
+**Cerrado el 2 de diciembre de 2026.** Los tres ítems retenidos porque la página de harness engineering de OpenAI devolvía 403 se resolvieron cuando la página abrió en su propia dirección: P2.02 (una herramienta cuya descripción promete una puerta que su código no tiene, del estudio de código fuente) y la mitad de P2.03 sobre los linters propios entraron en la Parte 2; P2.17 (legibilidad para el agente) entró en la Parte 2 y en la sección del README sobre operar el repositorio; P2.04 se rechazó, porque citaría un handbook autopublicado sin dirección verificable para un punto que la tabla de instrucciones deterministas y no deterministas de la propia Anthropic resuelve mejor, y esa tabla entra con SPC.02 del plan del ítem 8. El post de OpenAI no trae definición de harness engineering, lo que confirma la atenuación de P1.02 en la ola 8. Las tres entradas que quedan en `build/check_known.json` están todas en `docs/logbook.html`, que cita textualmente un texto anterior y un comentario de código; ese es su motivo escrito.
+
+---
+
+## 8. Aplicar el segundo plan de acción, en curso
+
+Abierto el 2 de diciembre de 2026. `docs/harness-medir-plano-v2-02Dez.pt.md`, versión 0.2, abierto a nuevas indicaciones (su sección 7 guarda la cola), complementa la especificación de octubre sin reabrirla. Unos sesenta cambios en once temas: un procedimiento para Reforzar (R), la economía del harness (ECO), patrones de delegación y verificación (DLG), memoria del agente (MEM), entrevista, spec y controles deterministas (SPC), un puente con VDSE (VDS), normas y seguridad (SEC), la guía compacta (TK), fuentes (SRC), pendientes de higiene (PND) y lo que los estudios empíricos dicen sobre el efecto y el costo del harness (HTX). Siete olas, de 0 a 6, cada una con el checklist de la sección 4 del plan y un commit por ola que cite los identificadores de los ítems. Diez decisiones quedan para el autor (sección 5, D1 a D10).
+
+La ola 0 se cerró el 2 de diciembre de 2026, ver arriba, salvo PND.01, que espera al autor. Donde `sources/inventory.md` (ronda del 2 de diciembre de 2026) discrepa del plan, prevalece el inventario, y el texto del propio plan no se reescribe.
+
+**Listo cuando:** cada ítem del plan esté aplicado o rechazado con motivo escrito, y las decisiones de su sección 5 estén registradas en `STATUS.md`.
 
 ---
 

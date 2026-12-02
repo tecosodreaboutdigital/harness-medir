@@ -204,9 +204,9 @@
 <p><strong>Who it is for.</strong> N2, tasks long enough that a resume point is worth having.</p>
 <p><strong>Minimum tier.</strong> N2, because it presupposes durable state and verification between parts.</p>
 <p><strong>When not to use it.</strong> A short task that fits in a single run. Partitioning here is cost without benefit.</p>
-<p><strong>How to start in 15 minutes.</strong> Read the source code before installing. It is small (three commits as of August 2026), with no network dependency, and the full audit fits in a single reading session.</p>
+<p><strong>How to start in 15 minutes.</strong> Read the source code before installing. It is small (three commits, the last on 21 August 2026, unchanged when read again on 2 December), and the full audit fits in a single reading session. Its only network use is optional: at the start of a meaningful use, if a network is there, it checks its own origin for a newer version, at most once per session, asks before any update, never updates itself, and flags as risky any update that removes a gate or widens autonomy.</p>
 
-<div class="rule-box"><span class="lbl">Honest limits</span><p>MIT, but still new: three commits, and the project itself states it has only been exercised in one environment. It gains points for being small and quick to audit, it loses points for having no track record in production.</p></div>
+<div class="rule-box"><span class="lbl">Honest limits</span><p>MIT, but still new: three commits, and the project itself states it has only been exercised on Claude Code and has no evaluation suite yet. Its author names the test worth running: start a wave, kill the session halfway, and measure what survives on disk. It gains points for being small and quick to audit, it loses points for having no track record in production.</p></div>
 
 <p>Repository: <a href="https://github.com/AndreAlmeidaDC/holdfast">github.com/AndreAlmeidaDC/holdfast</a></p>
 

@@ -5,7 +5,7 @@
 
 <p class="deck">Na parte 1, uma diretora de operações descobriu que tinha contratado um trabalhador sem processo, sem alçada e sem auditoria. Ela corrigiu metade do problema. Esta parte é sobre a outra metade, que é a que quase ninguém constrói.</p>
 
-<p class="byline">Fernando Teco Sodré · Outubro de 2026 · Leitura de 29 minutos</p>
+<p class="byline">Fernando Teco Sodré · Dezembro de 2026 · Leitura de 29 minutos</p>
 
 <nav class="toc">
   <p>Neste artigo</p>
@@ -41,6 +41,8 @@
 <p>É exatamente aqui que a parte 1 termina e esta começa. Ela saiu de N0 e chegou em N1, nas <a href="harness-p1.html#pt-faixas">faixas de autonomia</a>: agora existe guia. O que ainda não existe é verificador.</p>
 
 <blockquote><p>Pedir ao sistema que siga uma regra não é a mesma coisa que verificar se ela foi seguida. Um é instrução. O outro é portão. E sem portão, um guia é uma recomendação muito bem escrita.</p></blockquote>
+
+<p>A distância aparece até em ferramentas feitas por quem conhece bem o problema. Um estudo de 2026 sobre o código-fonte de onze harnesses de programação encontrou uma ferramenta cuja descrição avisava ao modelo que a edição falharia se o arquivo não tivesse sido lido antes, enquanto o código da ferramenta não guardava nenhum registro do que tinha sido lido (<a class="src" href="harness-sources.html#pt-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">o estudo</a>). A frase prometia um portão que não existia. O veredito do próprio estudo é que o texto do prompt expressa um desejo de comportamento, não um mecanismo.</p>
 
 <p>O <a href="harness-p1.html#pt-medir">ciclo MEDIR</a> organizou os cinco passos na parte 1. Esta parte percorre três deles em detalhe, que são onde a instrumentação mora: Equipar, Delegar e Inspecionar. Mapear já foi tratado, porque contrato de tarefa é o assunto inteiro da parte 1. Reforçar aparece no fim, porque só faz sentido depois que existe o que reforçar.</p>
 
@@ -101,7 +103,7 @@
 
 <p>A regra de investimento é simples e economiza muito dinheiro: <strong>o que puder ser verificado de forma dura, verifique de forma dura</strong>. Julgamento é caro, lento e não determinístico, e deve ser reservado ao que a verificação dura não alcança, que é o campo semântico.</p>
 
-<p>Um achado de um estudo de 2026 sobre o código-fonte de onze harnesses de programação aponta na mesma direção: ao longo do primeiro semestre, a política de comportamento saiu da prosa do prompt e foi para a configuração (<a class="src" href="harness-sources.html#pt-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">o estudo</a>). O que pode ser imposto deixa de ser pedido numa frase.</p>
+<p>Um achado de um estudo de 2026 sobre o código-fonte de onze harnesses de programação aponta na mesma direção: ao longo do primeiro semestre, a política de comportamento saiu da prosa do prompt e foi para a configuração (<a class="src" href="harness-sources.html#pt-src-barbaste" data-tip="Barbaste et al., Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents, arXiv:2609.00006, July 2026.">o estudo</a>). O que pode ser imposto deixa de ser pedido numa frase. <a class="src" href="harness-sources.html#pt-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 de fevereiro de 2026.">A equipe da OpenAI</a> descreve o mesmo movimento de dentro de um projeto: as regras de arquitetura são "enforced mechanically via custom linters (Codex-generated, of course!) and structural tests", impostas por linters próprios e testes estruturais, e, como os linters são dela, as mensagens de erro são escritas para dizer ao agente como consertar o que ele quebrou.</p>
 
 <p>Existe também um efeito de custo que mudou recentemente. Verificação automática sempre existiu e sempre foi subutilizada, porque configurar regras dava trabalho demais para o retorno. <a class="src" href="harness-sources.html#pt-src-bockeler-sensors" data-tip="Birgitta Böckeler, Thoughtworks. Maintainability sensors for coding agents, martinfowler.com, 2026.">Böckeler</a> observa que a balança virou: hoje é barato pedir ao próprio sistema que escreva as regras e os scripts de conferência, o que derruba o custo de entrada, enquanto o benefício subiu, porque essas verificações pegam justamente os erros típicos de máquina que um humano não cometeria.</p>
 
@@ -122,6 +124,8 @@
 <blockquote><p>Janela de contexto é memória volátil. Sistema de arquivos é disco. Tudo o que importa vai para o disco.</p></blockquote>
 
 <p>Na prática, isso significa manter fora da conversa três coisas: o plano com as etapas e o que já foi concluído, as decisões tomadas e por quê, e o registro do que foi feito em cada sessão. A sessão seguinte lê esses arquivos, entende onde parou e avança. É o estado real do trabalho, não uma recontagem da conversa anterior.</p>
+
+<p><a class="src" href="harness-sources.html#pt-src-lopopolo" data-tip="Ryan Lopopolo, OpenAI, &quot;Harness engineering: leveraging Codex in an agent-first world&quot;, 11 de fevereiro de 2026.">A equipe da OpenAI</a>, que construiu um produto com código escrito inteiramente por agentes, dá nome à propriedade que tudo isso produz: o trabalho precisa ser legível para o agente. "From the agent's point of view, anything it can't access in-context while running effectively doesn't exist": do ponto de vista do agente, o que ele não consegue acessar enquanto trabalha simplesmente não existe. Uma decisão tomada num chat, um documento guardado em outro lugar ou uma regra que mora na cabeça de alguém é, para o agente, uma regra que nunca foi feita.</p>
 
 <p>Manter o trabalho fora da conversa importa também porque toda forma de encurtar uma conversa é uma decisão sem volta. O relato da Anthropic sobre seus managed agents diz que compactação, notas de memória e poda envolvem escolhas irreversíveis sobre o que guardar, e por isso mantém a sessão inteira como um log separado, só de acréscimo (<a class="src" href="harness-sources.html#pt-src-managed-agents" data-tip="Anthropic, Scaling Managed Agents, anthropic.com, 2026.">o texto</a>).</p>
 

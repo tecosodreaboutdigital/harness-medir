@@ -85,7 +85,11 @@ def repo_facts(slug):
     if meta is None:
         return {'repo': slug, 'error': err}
     head, herr = gh('repos/%s/commits/%s' % (slug, meta['default_branch']))
-    lic_file, _ = gh('repos/%s/license' % slug)
+    lic_file, lerr = gh('repos/%s/license' % slug)
+    # 404 means the repository has no licence file; any other failure is
+    # a read we could not make, recorded as such rather than as "no file"
+    if lic_file is None and lerr and '404' not in lerr and 'Not Found' not in lerr:
+        lic_file = {'path': 'error: ' + lerr}
     readme, _ = gh('repos/%s/readme' % slug, raw=True)
     declared = None
     if readme:

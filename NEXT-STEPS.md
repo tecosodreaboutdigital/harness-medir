@@ -120,6 +120,12 @@ Two things the write-up also named as working as intended, kept here for the rec
 
 **Open decisions closed, 5 October 2026.** The D5 annotation box was widened (152 to 172) in all languages; "homologador" stays in Portuguese and "certificador" in Spanish, written into `STANDARDS`; twelve installed skills that had fallen behind their origins were brought back to the origin's text, in `~/.claude/skills` and in `.claude/skills`, after stating each origin's live state and on the operator's explicit confirmation (the count was twelve, not fourteen as an earlier note said); and `diagnosing-superpowers` was installed in both places. A second read found all 39 installed skills identical to their origins. Nothing from those skills is logged as used (see `TOOLS.md`). `build/generate_toolkit_manifest.py` no longer breaks when the skill count in a `TOOLS.md` heading changes.
 
+---
+
+## Completed on 2 December 2026
+
+**Wave 0 of the second action plan: hygiene and sources.** The plan (`docs/harness-medir-plano-v2-02Dez.pt.md`, see item 8) lists twenty sources; all of them were opened again at their own address, by four reading agents in parallel, before any of them enters a page, and recorded in `sources/inventory.md` with a status and a note each. The reading corrected the plan in several places, and the ledger wins where they disagree: S17 is dated 3 October and 18 November 2026, not 6 October and 19 November; HarnessTax is UC Berkeley and Arena, not Berkeley alone, and the 71% and the significance tests belong to Tunguz, not to the study; CooperBench's 30% compares two agents with one agent doing both features, not with each agent alone; the Google study's +80.8% and its 39% to 70% each belong to one benchmark, and its version of record is in Nature Machine Intelligence under another title; Self-Harness hides its held-out split from the proposer but uses it in the acceptance gate; SoL-Pi's 50.0% and 54.3% are against the native harnesses, in a figure caption; S18 has one study that points the other way on cost (Arjmandi) and one that is not independent of HarnessTax (Park et al.). Eight sources entered `harness-sources.html` (SRC.01). `build/check_upstream.py` ran again (TK.03): nothing archived, `rjmurillo/ai-agents` relicensed from MIT to Apache-2.0 on 24 November, and sixteen installed skills now behind their origins, not reinstalled because that needs the operator's confirmation; the script also stopped recording a failed licence read as "no licence file". holdfast's entry no longer says it has no network dependency (TK.08). `STATUS.md` was brought to 2 December (PND.03). PND.01, whether MEDIR predates a 29 August article that overlaps with Part 1, waits on the author's dates.
+
 ## 1. Write Part 3, done
 
 **Status: written and live at `harness-p3.html`, all three languages.** The nine sections below are all in the body (`build/body_p3_en.html`, `_pt.html`, `_es.html`), with the five diagrams inline and fully translated (including every SVG label, checked by rendering each diagram standalone in all three languages, no overflow, no overlap), the matrix-of-authority and receipt-schema artefacts in the text, both honesty obligations honoured, and the Air Canada character arc closing in section 9. Word counts run close across the three (EN 5,131, PT 5,468, ES 5,676), consistent with a real translation rather than a summary. Kept as tracking record below.
@@ -246,11 +252,23 @@ Raised and closed 20 September 2026. The author decided that subagent tokens cou
 
 ---
 
-## 7. Apply the consolidated change specification, in progress
+## 7. Apply the consolidated change specification, done
 
 Raised 5 October 2026. `docs/harness-medir-mudancas-consolidadas 05Out.md` lists 147 changes, 46 of high priority, in nine waves ordered so that each uses what the last left ready (section 9 of that document). Wave 1, sensors first (`BLD.01` to `BLD.05`), closed on 5 October 2026, see above. Waves 2 (hygiene and wrong facts), 3 (bibliography), 4 (compact guide and skills), 5 (playbook), 6 (diagrams) and 7 (Parts 2 and 3, apart from the three items held back above), 8 (Parts 1 and 4 and the glossary) and 9 (site and log) closed on 5 October 2026. Nothing remains of the nine waves except the items held back and listed above. Each wave ends with the checklist in section 9 of the specification, and the known findings in `build/check_known.json` are the measure of progress: the list has to reach empty, or every remaining entry has to carry a written reason.
 
 **Done when:** every item in the specification is either applied or recorded as declined with a reason, and `build/check_known.json` holds no entry without one.
+
+**Closed 2 December 2026.** The three items held back because OpenAI's harness-engineering page returned 403 were settled once the page opened at its own address: P2.02 (a tool whose description promises a gate its code does not have, from the source-code study) and the custom-linter half of P2.03 went into Part 2; P2.17 (legibility to the agent) into Part 2 and the README's section on operating the repository; P2.04 was declined, because it would cite a self-published handbook with no verifiable address for a point Anthropic's own table of deterministic and non-deterministic instructions makes better, and that table enters with SPC.02 of the plan in item 8. OpenAI's post carries no definition of harness engineering, which confirms the softening of P1.02 in wave 8. The three entries left in `build/check_known.json` are all in `docs/logbook.html`, which quotes earlier text and a code comment verbatim; that is their written reason.
+
+---
+
+## 8. Apply the second action plan, in progress
+
+Raised 2 December 2026. `docs/harness-medir-plano-v2-02Dez.pt.md`, version 0.2, open to new suggestions (its section 7 keeps the queue), complements the October specification without reopening it. About sixty changes in eleven themes: a procedure for Reinforce (R), the economics of the harness (ECO), delegation patterns and verification (DLG), agent memory (MEM), interview, spec and deterministic controls (SPC), a bridge to VDSE (VDS), standards and security (SEC), the compact guide (TK), sources (SRC), pending hygiene (PND) and what the empirical studies say about the harness's effect and cost (HTX). Seven waves, 0 to 6, each with the checklist of the plan's section 4 and one commit per wave citing the item identifiers. Ten decisions are reserved for the author (section 5, D1 to D10).
+
+Wave 0 closed on 2 December 2026, see above, except PND.01, which waits on the author. Where `sources/inventory.md` (round of 2 December 2026) disagrees with the plan, the ledger wins, and the plan's own text is not rewritten.
+
+**Done when:** every item of the plan is applied or declined with a written reason, and the decisions of its section 5 are recorded in `STATUS.md`.
 
 ---
 
