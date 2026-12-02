@@ -820,6 +820,8 @@ def main(recount=False):
     count_changes = 0
     tokens_frozen = 0
     tokens_differ = 0
+    carried_used = False
+    carried_from = None
 
     for row, (derived_bucket, derived_split), (sub_bucket, sub_split), versions_row in zip(
             rows, derived, sub_derived, versions_derived):
@@ -838,6 +840,21 @@ def main(recount=False):
         else:
             bucket, split = derived_bucket, derived_split
             subagent = full_tokens(sub_bucket, sub_split)
+            # O primeiro commit depois do ultimo marco gravado herda o que a
+            # execucao anterior ja gravou como tokens_since_last_commit, quando
+            # a transcricao daquela janela expirou e a re-derivacao da zero.
+            # Sem isso o marco seria congelado com um zero falso. E um piso:
+            # o que a sessao gastou entre aquela execucao e o commit se perdeu.
+            carried = previous.get('tokens_since_last_commit') or {}
+            if (not carried_used and prev_ms and not any(derived_bucket.values())
+                    and not any(sub_bucket.values()) and any(carried.values())
+                    and previous.get('generated_at')
+                    and datetime.fromisoformat(previous['generated_at']) < datetime.fromisoformat(row['iso'])):
+                bucket = {k: carried.get(k, 0) for k in LEGACY_KINDS}
+                split = previous.get('tokens_since_last_commit_split')
+                subagent = None
+                carried_from = previous.get('generated_at')
+            carried_used = True
         tokens = milestone_tokens(bucket, split, subagent)
         total = four_counters(tokens)
         for k in cum_tokens:
@@ -896,6 +913,11 @@ def main(recount=False):
                 milestone['cache_avoided'] = avoided
         if prev is not None and prev.get('repricings'):
             milestone['repricings'] = prev['repricings']
+        if prev is not None and prev.get('tokens_carried_from'):
+            milestone['tokens_carried_from'] = prev['tokens_carried_from']
+        elif prev is None and carried_from:
+            milestone['tokens_carried_from'] = carried_from
+            carried_from = None
         milestones.append(milestone)
 
     print('tokens congelados de %d marcos (%d diferem da re-derivacao das transcricoes atuais: mantido o gravado)'

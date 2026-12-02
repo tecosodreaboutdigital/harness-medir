@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-10-06T21:48:52.077503+00:00",
+  "generated_at": "2026-12-02T11:12:12.671709+00:00",
   "session_files": [
-    "03f090a0-5d6e-4920-b3e6-2a65dc47ebd3.jsonl",
-    "03fe2a7b-d6be-43df-83d8-28e4b3e35b12.jsonl",
-    "2bd825fa-a8e8-476e-bf87-4591d6537437.jsonl",
-    "53f37137-6915-4852-bfe5-28f319ee3f49.jsonl",
-    "5cca66f1-772b-46bc-aa39-3590a003ce38.jsonl",
-    "700145fd-41ab-4891-9784-7a9f145a2193.jsonl",
-    "7f526096-6cdc-4cd0-ab18-2ff52b338719.jsonl",
-    "9ceec93a-9776-453d-af08-f860720eb670.jsonl",
-    "b4a46e8e-3bf4-4950-8ca7-8e72c302b597.jsonl",
-    "c37b3f32-e79a-4dbb-bed8-b26ffe157825.jsonl",
-    "d4bb11b8-6bcc-462a-8982-6cde47e57a98.jsonl",
-    "e5f70a13-d5e8-42e9-b7e6-012cf295bbfe.jsonl"
+    "ceaf01ab-a9c0-4656-a256-9a3996003493.jsonl"
   ],
   "count_rules_hash": "4d561bfe450e594f",
   "milestones": [
@@ -5990,32 +5979,144 @@
         "2.1.289": 34
       },
       "cache_avoided": 27.8049
-    }
-  ],
-  "tokens_since_last_commit": {
-    "input": 8,
-    "output": 2801,
-    "cache_read": 1495481,
-    "cache_creation": 487725
-  },
-  "tokens_since_last_commit_split": {
-    "cache_creation_1h": 487725,
-    "by_model": {
-      "claude-sonnet-5-5": {
+    },
+    {
+      "hash": "9e3610f",
+      "timestamp": "2026-10-06T18:49:50-03:00",
+      "subject": "Regenerate the project log: milestones M105 to M108 (regeneration, D3 text, two decisions closed, skills reinstalled)",
+      "words_published": 140978,
+      "code_lines": 15731,
+      "governance_lines": 853,
+      "tokens_bucket": {
         "input": 8,
         "output": 2801,
         "cache_read": 1495481,
-        "cache_creation": 487725,
-        "cache_creation_1h": 487725
+        "cache_creation": 487725
+      },
+      "tokens_total": {
+        "input": 8,
+        "output": 2801,
+        "cache_read": 1495481,
+        "cache_creation": 487725
+      },
+      "tokens_cumulative": {
+        "input": 15030,
+        "output": 7071359,
+        "cache_read": 1843837078,
+        "cache_creation": 27104240
+      },
+      "cost_recorded": {
+        "amount": 2.278,
+        "currency": "USD",
+        "priced_at": "2026-10-05",
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5"
+      },
+      "tokens_split": {
+        "cache_creation_1h": 487725,
+        "by_model": {
+          "claude-sonnet-5-5": {
+            "input": 8,
+            "output": 2801,
+            "cache_read": 1495481,
+            "cache_creation": 487725,
+            "cache_creation_1h": 487725
+          }
+        }
+      },
+      "cache_avoided": 2.6919,
+      "tokens_carried_from": "2026-10-06T21:48:52.077503+00:00"
+    },
+    {
+      "hash": "a655489",
+      "timestamp": "2026-12-02T08:02:26-03:00",
+      "subject": "Wave 0 of the action plan v2: hygiene and sources (TK.03, TK.08, SRC.01 to SRC.03, HTX.06, PND.02 to PND.04)",
+      "words_published": 143568,
+      "code_lines": 15872,
+      "governance_lines": 880,
+      "tokens_bucket": {
+        "input": 138,
+        "output": 94831,
+        "cache_read": 14917313,
+        "cache_creation": 278884
+      },
+      "tokens_total": {
+        "input": 320,
+        "output": 165356,
+        "cache_read": 24023657,
+        "cache_creation": 806963
+      },
+      "tokens_cumulative": {
+        "input": 15350,
+        "output": 7236715,
+        "cache_read": 1867860735,
+        "cache_creation": 27911203
+      },
+      "cost_recorded": {
+        "amount": 12.9846,
+        "currency": "USD",
+        "priced_at": "2026-12-02",
+        "provider": "anthropic",
+        "model": "claude-opus-5-5"
+      },
+      "tokens_split": {
+        "cache_creation_1h": 278884,
+        "by_model": {
+          "claude-opus-5-5": {
+            "input": 138,
+            "output": 94831,
+            "cache_read": 14917313,
+            "cache_creation": 278884,
+            "cache_creation_1h": 278884
+          }
+        }
+      },
+      "subagent_tokens": {
+        "input": 182,
+        "output": 70525,
+        "cache_read": 9106344,
+        "cache_creation": 528079,
+        "cache_creation_1h": 0,
+        "by_model": {
+          "claude-opus-5-5": {
+            "input": 182,
+            "output": 70525,
+            "cache_read": 9106344,
+            "cache_creation": 528079,
+            "cache_creation_1h": 0
+          }
+        }
+      },
+      "harness_versions": {
+        "2.1.333": 67
+      },
+      "cache_avoided": 91.2899
+    }
+  ],
+  "tokens_since_last_commit": {
+    "input": 30,
+    "output": 11496,
+    "cache_read": 4154355,
+    "cache_creation": 21445
+  },
+  "tokens_since_last_commit_split": {
+    "cache_creation_1h": 21445,
+    "by_model": {
+      "claude-opus-5-5": {
+        "input": 30,
+        "output": 11496,
+        "cache_read": 4154355,
+        "cache_creation": 21445,
+        "cache_creation_1h": 21445
       }
     }
   },
   "cost_since_last_commit": {
-    "amount": 2.278,
+    "amount": 1.2325,
     "currency": "USD",
-    "priced_at": "2026-10-05",
+    "priced_at": "2026-12-02",
     "provider": "anthropic",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-opus-5-5"
   },
   "unpriced_milestones": 65,
   "last_repriced_at": "2026-10-05T11:41:53.588932+00:00",
