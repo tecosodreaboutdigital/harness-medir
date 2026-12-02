@@ -170,6 +170,8 @@ The full log, with the per-milestone table and the methodology behind these numb
 │   └── part4/                         D6 to D10, SVG plus a matching PNG for Medium
 ├── docs/
 │   ├── harness-p3-p4-briefing.pt.md   working dossier for Parts 3 and 4, internal, Portuguese only
+│   ├── harness-medir-mudancas-consolidadas 05Out.md   the October change specification, 147 items in nine waves, closed
+│   ├── harness-medir-plano-v2-02Dez.pt.md   the second action plan, seven waves, in progress (NEXT-STEPS item 8)
 │   ├── logbook.html                   trilingual, generated from git and the session's real usage
 │   ├── assets/logbook-metrics.json    the log's raw data, never edited by hand
 │   ├── assets/prices.json             dated, append-only price ledger, ported from milestone-loc-tokens-ai-ledger
@@ -241,7 +243,7 @@ Important technical detail: anchor identifiers and SVG markers are prefixed by l
 
 1. Read `STANDARDS.md`. It holds the writing and formatting rules that cannot be violated, including the absolute ban on em dashes.
 2. Read `STATUS.md` to know exactly what is ready.
-3. Follow `NEXT-STEPS.md` in order.
+3. Follow `NEXT-STEPS.md` in order. The current programme is its item 8, the second action plan in `docs/harness-medir-plano-v2-02Dez.pt.md`, applied one wave at a time. Where the plan and `sources/inventory.md` disagree on a fact, the ledger wins: every source of the plan was opened again before use, and the reading corrected the plan in several places.
 4. Before citing any tool, check `sources/inventory.md`. An unverified source does not enter a signed document.
 5. Before installing any third-party skill to work on this project, follow the same checklist the project recommends to third parties, and log the result in `TOOLS.md`.
 

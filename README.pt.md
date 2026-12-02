@@ -170,6 +170,8 @@ O diário completo, com a tabela por marco e a metodologia por trás desses núm
 │   └── part4/                         D6 a D10, SVG mais um PNG pareado para o Medium
 ├── docs/
 │   ├── harness-p3-p4-briefing.pt.md   dossiê de trabalho das partes 3 e 4, interno, só em português
+│   ├── harness-medir-mudancas-consolidadas 05Out.md   a especificação de mudanças de outubro, 147 itens em nove ondas, fechada
+│   ├── harness-medir-plano-v2-02Dez.pt.md   o segundo plano de ação, sete ondas, em andamento (item 8 do NEXT-STEPS)
 │   ├── logbook.html                   trilíngue, gerado a partir do git e do uso real da sessão
 │   ├── assets/logbook-metrics.json    dado bruto do diário, nunca editado à mão
 │   ├── assets/prices.json             livro-razão de preço datado e apensado, portado de milestone-loc-tokens-ai-ledger
@@ -241,7 +243,7 @@ Detalhe técnico importante: os identificadores de âncora e os marcadores de SV
 
 1. Leia `STANDARDS.md`. Ele contém as regras de escrita e formatação que não podem ser violadas, incluindo a proibição absoluta de travessões.
 2. Leia `STATUS.md` para saber exatamente o que está pronto.
-3. Siga `NEXT-STEPS.md` na ordem.
+3. Siga `NEXT-STEPS.md` na ordem. O programa atual é o item 8, o segundo plano de ação em `docs/harness-medir-plano-v2-02Dez.pt.md`, aplicado uma onda por vez. Onde o plano e `sources/inventory.md` discordam sobre um fato, prevalece o inventário: cada fonte do plano foi aberta de novo antes do uso, e a leitura corrigiu o plano em vários pontos.
 4. Antes de citar qualquer ferramenta, confira `sources/inventory.md`. Fonte não verificada não entra em documento assinado.
 5. Antes de instalar qualquer skill de terceiro para trabalhar neste projeto, siga o mesmo checklist que o projeto recomenda a terceiros, e registre o resultado em `TOOLS.md`.
 
