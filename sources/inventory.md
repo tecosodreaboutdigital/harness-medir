@@ -54,7 +54,7 @@ This ledger stays in English only: it is an internal verification tool for whoev
 | V | Inspect | Semgrep | https://github.com/semgrep/semgrep | Semgrep, Inc. LGPL 2.1. Static analysis for security patterns, runs locally, code is not uploaded by default |
 | V | Reinforce | ai-slop-cleaner | https://github.com/yeachan-heo/oh-my-claudecode | The real source of the cleanup skill cited in Part 2. Regression-safe flow, with a separate writer and reviewer |
 | V | Reinforce | humanizer | https://github.com/blader/humanizer | MIT. 25 AI-writing tells for English prose, grounded in Wikipedia's "Signs of AI writing" (WikiProject AI Cleanup). Added 10 September 2026, see TOOLS.md |
-| V | Secure | threat-modeling (rjmurillo/ai-agents) | https://github.com/rjmurillo/ai-agents | MIT when installed; the origin relicensed to Apache-2.0 on 24 Nov 2026 (commit `161cf5a`), so a reinstall from it comes under Apache-2.0. OWASP Four-Question Framework plus STRIDE, scoped install of one skill folder out of a larger personal collection. Added 10 September 2026, see TOOLS.md |
+| V | Secure | threat-modeling (rjmurillo/ai-agents) | https://github.com/rjmurillo/ai-agents | Apache-2.0 since the reinstall of 2 Dec 2026; the origin relicensed from MIT on 24 Nov 2026 (commit `161cf5a`), and the copies installed before that date were MIT. OWASP Four-Question Framework plus STRIDE, scoped install of one skill folder out of a larger personal collection. Added 10 September 2026, see TOOLS.md |
 | V | Govern | ai-act-skill | https://github.com/morellid/ai-act-skill | MIT. Task-routed EU AI Act checklist, already current with the Digital Omnibus (Regulation (EU) 2026/1744). Added 10 September 2026, see TOOLS.md |
 | V | Map | GitHub Spec Kit | https://github.com/github/spec-kit | MIT. Named the spec-before-code category. Kiro, Tessl and OpenSpec cited via Böckeler's comparative review, with no directly verified link |
 | V | Reference | autoresearch | https://github.com/karpathy/autoresearch | Reference agentic flow, this one actually by Karpathy |
@@ -451,7 +451,7 @@ The Google Cloud article (S5: YK Sugi, *5 agent orchestration patterns backed by
 
 ### Curated repositories, read from the GitHub API on 2 December 2026
 
-Written by `build/check_upstream.py` into `sources/upstream.json` (first read 10:39 UTC, repeated after a fix to the script: a failed read of a repository's licence file used to be recorded as "no licence file" and is now recorded as an error). Nothing is archived. `rjmurillo/ai-agents` relicensed from MIT to Apache-2.0 on 24 November 2026. Sixteen installed skills now differ from their origin's `SKILL.md`, see TOOLS.md.
+Written by `build/check_upstream.py` into `sources/upstream.json` (first read 10:39 UTC, repeated after a fix to the script: a failed read of a repository's licence file used to be recorded as "no licence file" and is now recorded as an error). Nothing is archived. `rjmurillo/ai-agents` relicensed from MIT to Apache-2.0 on 24 November 2026. Sixteen installed skills differed from their origin's `SKILL.md` at that reading; on the operator's confirmation they were reinstalled the same day, and a second read at 18:37 UTC found all 39 identical, see TOOLS.md.
 
 | Status | Id | Repository | What was read |
 |---|---|---|---|

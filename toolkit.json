@@ -53,7 +53,7 @@
     "secure",
     "govern"
   ],
-  "source_hash": "eca4afdf07f49ef1f1162c2904ccae04422ea090177246e8717d65a27ed50687",
+  "source_hash": "54b182bd2421f4fa306398600db6779d4ad569d3e602f73da6d36987d1a0174f",
   "entries": [
     {
       "id": "superpowers",
@@ -95,15 +95,14 @@
         "archived": false,
         "head_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
         "head_date": "2026-11-03",
-        "stars": 330962
+        "stars": 331261
       },
       "licence_file": true,
       "trust_tier": "community",
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 7,
-        "identical": 8
+        "identical": 15
       },
       "audit": {
         "contains_scripts": true,
@@ -162,15 +161,14 @@
         "archived": false,
         "head_sha": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
         "head_date": "2026-11-30",
-        "stars": 337499
+        "stars": 337769
       },
       "licence_file": true,
       "trust_tier": "community",
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 4,
-        "identical": 8
+        "identical": 12
       },
       "audit": {
         "contains_scripts": false,
@@ -254,7 +252,7 @@
         "archived": false,
         "head_sha": "2c606141936f1eeef17fa3043a72095b4765b9c2",
         "head_date": "2026-04-20",
-        "stars": 237938
+        "stars": 238039
       },
       "licence_file": false,
       "trust_tier": "community",
@@ -300,14 +298,14 @@
         "archived": false,
         "head_sha": "a1ae209c28689111e35f71886a04f4ebf61d3188",
         "head_date": "2026-12-01",
-        "stars": 41160
+        "stars": 41165
       },
       "licence_file": true,
       "trust_tier": "community",
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 1
+        "identical": 1
       },
       "audit": {
         "contains_scripts": false,
@@ -345,14 +343,14 @@
         "archived": false,
         "head_sha": "a32f24407364c74c812b43c15926d638bee1e072",
         "head_date": "2026-11-19",
-        "stars": 76082
+        "stars": 76236
       },
       "licence_file": true,
       "trust_tier": "community",
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 1
+        "identical": 1
       },
       "audit": {
         "contains_scripts": false,
@@ -392,7 +390,7 @@
         "archived": false,
         "head_sha": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
         "head_date": "2026-11-27",
-        "stars": 18472
+        "stars": 18473
       },
       "licence_file": true,
       "trust_tier": "community",
@@ -447,7 +445,7 @@
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 1
+        "identical": 1
       },
       "audit": {
         "contains_scripts": false,
@@ -483,7 +481,7 @@
       "upstream": {
         "repo": "rjmurillo/ai-agents",
         "archived": false,
-        "head_sha": "b472e88b85c1b950b62a717ea720a7fec0dfce62",
+        "head_sha": "b27cfacf255a2230f79a7edb9a5f047e1950fe79",
         "head_date": "2026-12-02",
         "stars": 50
       },
@@ -492,7 +490,7 @@
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 1
+        "identical": 1
       },
       "audit": {
         "contains_scripts": true,
@@ -582,7 +580,7 @@
       "pinned_ref": null,
       "pinned_ref_note": "The installed copies never recorded the commit they came from. Instead, each skill's SKILL.md was compared with the origin's default branch on verified_at: see installed_vs_upstream.",
       "installed_vs_upstream": {
-        "differs": 1
+        "identical": 1
       },
       "audit": {
         "contains_scripts": true,
@@ -596,12 +594,12 @@
           "milestone-loc-tokens-ai-ledger: engine/generate_metrics.py",
           "milestone-loc-tokens-ai-ledger: engine/git_source.py",
           "milestone-loc-tokens-ai-ledger: engine/prices.py",
+          "milestone-loc-tokens-ai-ledger: engine/rollup.py",
           "milestone-loc-tokens-ai-ledger: engine/scrub.py",
           "milestone-loc-tokens-ai-ledger: engine/svg_chart.py",
           "milestone-loc-tokens-ai-ledger: engine/update_prices.py",
           "milestone-loc-tokens-ai-ledger: engine/__init__.py",
-          "milestone-loc-tokens-ai-ledger: engine/readers/claude_code.py",
-          "milestone-loc-tokens-ai-ledger: engine/readers/__init__.py"
+          "milestone-loc-tokens-ai-ledger: engine/readers/claude_code.py"
         ],
         "network_flagged_files": [
           "milestone-loc-tokens-ai-ledger: engine/scrub.py"
